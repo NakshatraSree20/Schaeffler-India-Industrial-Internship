@@ -4,8 +4,6 @@
 
 I completed a 12-day industrial internship in the Maintenance Department at Schaeffler India Limited, Hosur, from **16 to 27 December 2024**. The experience introduced me to maintenance practices, industrial automation, manufacturing systems, and automotive components in a production environment.
 
-![Internship group at Schaeffler Hosur](images/Photo.jpeg)
-
 ## Internship overview
 
 The internship focused on understanding how maintenance and automation support safe, reliable manufacturing. I studied the role of PLCs and industrial sensors, observed relays and electrical control panels, and learned how preventive maintenance and production workflows fit into day-to-day plant operations.
@@ -42,9 +40,3 @@ The internship focused on understanding how maintenance and automation support s
 | Department | Maintenance |
 | Period | 16–27 December 2024 |
 | Duration | 12 days |
-
-## Supporting materials
-
-- [Internship completion certificate](certificate/Schaeffler_India_Limited_Hosur.pdf)
-- [Internship presentation](presentation/Schaeffler_India_Limited_Hosur_PPT.pptx)
-- [Internship group photo](images/Photo.jpeg)
