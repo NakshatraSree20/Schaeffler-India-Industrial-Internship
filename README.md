@@ -6,25 +6,51 @@ I completed a 12-day industrial internship in the Maintenance Department at Scha
 
 ![Internship group at Schaeffler Hosur](images/Photo.jpeg)
 
-## Internship overview
+## What I learned
 
-The internship focused on understanding how maintenance and automation support safe, reliable manufacturing. I studied the role of PLCs and industrial sensors, observed relays and electrical control panels, and learned how preventive maintenance and production workflows fit into day-to-day plant operations.
+### PLCs and industrial automation
 
-## Technical learning
+- Studied PLC purpose, controller components, input/output devices, installation basics, operating principles, and applications in manufacturing equipment.
+- Learned the basic PLC sequence: monitor inputs, process them through programmed logic, and control outputs such as motors and actuators.
+- Received an introduction to Ladder Logic and Structured Text, and how PLCs support conveyors, packaging, assembly, robotic equipment, and other production machinery.
+- Explored the role of variable-frequency drives (VFDs) in industrial equipment and automation.
 
-### Industrial automation and maintenance
+### Industrial sensors, relays, and control panels
 
-- Studied PLC fundamentals, including controller operation and the role of inputs and outputs in automated processes.
-- Observed how sensors, relays, actuators, and electrical control panels support manufacturing equipment.
-- Explored photoelectric, inductive, fork, pressure, vibration, temperature, flow, and safety sensors.
-- Learned about preventive maintenance, equipment troubleshooting, workplace safety, and quality practices.
-- Gained introductory exposure to **Modbus** and **Ethernet** communication in industrial environments.
+- Explored **photoelectric/optical, vibration, temperature, inductive, flow, pressure, fork, and safety sensors**.
+- Learned their example applications: object and position detection, machine-condition monitoring, temperature control, metal detection, liquid or gas flow measurement, hydraulic/pneumatic pressure monitoring, and safety protection.
+- Studied torque, temperature, and position sensing in a planetary-gear-set laboratory demonstration.
+- Learned how relays work as electrically operated switches in machine control and how control panels bring PLCs, sensors, and relays together.
+- Observed maintenance and troubleshooting practices for sensors and control panels.
 
-### Manufacturing systems
+### Maintenance, safety, and production
 
-- Learned how **Manufacturing Execution System (MES)** workflows support production monitoring and coordination.
-- Studied manufacturing processes and component functions across clutch release systems, planetary gear sets, and double-clutch assemblies.
-- Reviewed clutch release system variants, including the concentric slave cylinder and semi-slave cylinder, and the operating principles of planetary gear sets.
+- Learned about preventive maintenance, equipment troubleshooting, quality practices, and production workflows.
+- Studied facility safety protocols and the importance of safe practices around people, machines, and electrical equipment.
+- Gained an understanding of the maintenance team's role in equipment reliability, production continuity, efficiency, and continuous improvement.
+- The plant introduction covered high-precision manufacturing and clutch-assembly operations at the Hosur facility.
+
+### Industrial communication and digital manufacturing
+
+- Gained introductory exposure to **Modbus** and **Ethernet** as industrial communication methods.
+- Learned how a **Manufacturing Execution System (MES)** supports shop-floor production monitoring, coordination, and decision-making.
+- Received an overview of the **MIA platform** and its role in connecting and managing workplace applications and information workflows.
+- Observed how production data and digital tools support manufacturing operations.
+
+### Automotive systems
+
+- Studied the **Clutch Release System (CRS)**, including the concentric slave cylinder (CSC) and semi-slave cylinder (SSC).
+- Learned that the CSC combines a slave cylinder and release bearing in a compact hydraulic unit; hydraulic pressure disengages the clutch.
+- Studied the SSC's external hydraulic arrangement, which pushes the clutch release fork.
+- Learned the construction and operating principles of a **Planetary Gear Set (PGS)**: sun gear, planet gears, and ring gear, with different combinations providing gear ratios and torque transfer.
+- Reviewed planetary gear-set applications in automatic and hybrid transmissions, including torque, temperature, and position sensing examples.
+- Studied the **double-clutch assembly**, in which two clutches manage odd and even gears so the next gear can be prepared for a quicker shift.
+
+### Professional learning
+
+- Developed a broader view of how maintenance, safety, automation, digital manufacturing, and automotive engineering connect on a production floor.
+- Strengthened problem-solving and analytical thinking, and learned about teamwork, time management, and operational discipline in an industrial environment.
+- The internship also included an overview of the facility's longer-term improvement direction.
 
 ## Key takeaways
 
